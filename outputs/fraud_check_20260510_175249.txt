@@ -1,0 +1,18 @@
+FRAUD RISK REPORT
+Date: 2026-05-10 17:52:49
+
+VERDICT: FRAUD DETECTED
+
+Risk Score: 50.5%
+Risk Level: Medium Risk
+
+Metrics:
+  Quality: 70/100
+  Delivery Delay: 5 days
+  Accuracy: 65%
+
+Recommendation:
+  - Immediate investigation required
+  - Review all transactions
+
+============================================================
