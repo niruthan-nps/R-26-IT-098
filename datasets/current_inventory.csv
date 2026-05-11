@@ -1,0 +1,51 @@
+product_id,product_name,category,current_stock,unit_cost,unit_price,avg_daily_sales,reorder_level,supplier_lead_time,unit,perishable
+G001,Organic Bananas,Fresh Produce,1428,0.45,0.69,369.2,1846,5,lb,True
+G002,Red Apples,Fresh Produce,640,0.97,1.49,240.73,1203,4,lb,True
+G003,Fresh Tomatoes,Fresh Produce,846,1.29,1.99,166.37,831,5,lb,True
+G004,Romaine Lettuce,Fresh Produce,1661,1.29,1.99,176.13,880,4,head,True
+G005,Baby Carrots,Fresh Produce,1909,0.97,1.49,140.87,704,6,bag,True
+G006,Fresh Strawberries,Fresh Produce,2146,3.24,4.99,218.17,1090,3,pack,True
+G007,Broccoli Crowns,Fresh Produce,342,1.29,1.99,122.9,614,6,bunch,True
+G008,Yellow Onions,Fresh Produce,1517,0.64,0.99,161.3,806,3,bag,False
+G009,Fresh Spinach,Fresh Produce,279,2.27,3.49,119.43,597,6,pack,True
+G010,Potatoes 5lb,Fresh Produce,406,2.59,3.99,206.9,1034,6,bag,False
+G011,Whole Milk,Dairy,2924,2.92,4.49,422.33,2111,6,gallon,True
+G012,2% Milk,Dairy,5780,2.92,4.49,413.1,2065,6,gallon,True
+G013,Large Eggs,Dairy,4672,3.89,5.99,463.93,2319,2,dozen,True
+G014,Cheddar Cheese,Dairy,672,3.89,5.99,169.0,845,4,block,True
+G015,Greek Yogurt,Dairy,3457,0.84,1.29,291.2,1456,4,cup,True
+G016,Salted Butter,Dairy,1928,3.57,5.49,192.9,964,5,pack,True
+G017,Sour Cream,Dairy,518,1.62,2.49,136.37,681,3,tub,True
+G018,Cream Cheese,Dairy,587,1.94,2.99,153.03,765,3,pack,True
+G019,Ground Beef 80/20,Meat & Seafood,2457,3.89,5.99,294.43,1472,2,lb,True
+G020,Boneless Chicken Breast,Meat & Seafood,2035,4.54,6.99,312.0,1560,5,lb,True
+G021,Pork Chops,Meat & Seafood,2165,3.57,5.49,172.9,864,4,lb,True
+G022,Atlantic Salmon,Meat & Seafood,744,8.44,12.99,115.77,578,6,lb,True
+G023,Ground Turkey,Meat & Seafood,1569,3.57,5.49,132.57,662,3,lb,True
+G024,Bacon,Meat & Seafood,2117,5.19,7.99,216.43,1082,5,pack,True
+G025,Tilapia Fillets,Meat & Seafood,1190,5.84,8.99,117.7,588,4,lb,True
+G026,Deli Ham,Meat & Seafood,1523,3.89,5.99,186.93,934,5,lb,True
+G027,White Bread,Bakery,1960,1.62,2.49,357.9,1789,3,loaf,True
+G028,Whole Wheat Bread,Bakery,1402,1.94,2.99,282.87,1414,5,loaf,True
+G029,Burger Buns,Bakery,468,2.27,3.49,261.6,1308,6,pack,True
+G030,Bagels,Bakery,2157,2.92,4.49,214.3,1071,2,pack,True
+G031,Dinner Rolls,Bakery,1486,2.59,3.99,186.57,932,4,pack,True
+G032,Croissants,Bakery,1187,3.89,5.99,132.03,660,3,pack,True
+G033,White Rice,Pantry Staples,245,4.54,6.99,147.93,739,6,bag,False
+G034,Spaghetti Pasta,Pantry Staples,954,0.84,1.29,292.67,1463,4,box,False
+G035,Canned Tomatoes,Pantry Staples,374,0.97,1.49,204.47,1022,3,can,False
+G036,Black Beans,Pantry Staples,617,0.64,0.99,173.8,869,4,can,False
+G037,Olive Oil,Pantry Staples,828,5.84,8.99,134.57,672,4,bottle,False
+G038,All-Purpose Flour,Pantry Staples,2454,3.24,4.99,176.3,881,3,bag,False
+G039,Granulated Sugar,Pantry Staples,2212,2.59,3.99,152.43,762,3,bag,False
+G040,Peanut Butter,Pantry Staples,2895,2.92,4.49,207.63,1038,4,jar,False
+G041,Cereal,Pantry Staples,3662,3.24,4.99,248.2,1241,3,box,False
+G042,Pasta Sauce,Pantry Staples,1533,2.27,3.49,194.23,971,4,jar,False
+G043,Coca-Cola 12pk,Beverages,1870,5.84,8.99,291.43,1457,3,pack,False
+G044,Orange Juice,Beverages,490,3.24,4.99,199.07,995,6,bottle,True
+G045,Bottled Water 24pk,Beverages,153,3.24,4.99,361.33,1806,2,pack,False
+G046,Ground Coffee,Beverages,506,6.49,9.99,165.27,826,5,bag,False
+G047,Black Tea Bags,Beverages,1757,3.89,5.99,121.33,606,5,box,False
+G048,Apple Juice,Beverages,456,2.59,3.99,156.6,783,6,bottle,True
+G049,Energy Drink 4pk,Beverages,630,6.49,9.99,142.4,712,5,pack,False
+G050,Sports Drink 8pk,Beverages,1131,5.19,7.99,155.1,775,6,pack,False

@@ -1,0 +1,152 @@
+product_id,product_name,supplier_name,unit_cost,lead_time_days,reliability_score,min_order_quantity,quality_rating,delivery_days
+G001,Organic Bananas,Quality Foods Inc,1.89,5,0.99,50,4.1,Daily
+G001,Organic Bananas,Daily Distributors,1.8,3,0.93,100,4.0,Tue/Thu
+G001,Organic Bananas,Premier Supply,1.81,2,0.93,100,4.8,Daily
+G001,Organic Bananas,FreshFarms Co,2.16,3,0.84,25,4.4,Mon/Wed/Fri
+G002,Red Apples,FreshFarms Co,2.08,1,0.85,100,4.4,Daily
+G002,Red Apples,Premier Supply,2.52,3,0.96,25,5.0,Mon-Fri
+G003,Fresh Tomatoes,Daily Distributors,1.86,4,0.91,50,4.3,Daily
+G003,Fresh Tomatoes,Wholesale Direct,1.51,4,0.84,100,4.0,Tue/Thu
+G003,Fresh Tomatoes,Premier Supply,1.74,1,0.99,100,4.4,Mon-Fri
+G004,Romaine Lettuce,Daily Distributors,1.21,4,0.95,50,4.3,Daily
+G004,Romaine Lettuce,FreshFarms Co,1.18,3,0.95,25,4.5,Tue/Thu
+G004,Romaine Lettuce,Quality Foods Inc,1.23,5,0.96,100,4.6,Tue/Thu
+G005,Baby Carrots,Quality Foods Inc,0.84,2,0.89,25,4.1,Daily
+G005,Baby Carrots,FreshFarms Co,0.98,2,0.96,25,4.3,Tue/Thu
+G005,Baby Carrots,Premier Supply,0.89,6,0.97,25,4.1,Mon-Fri
+G006,Fresh Strawberries,FreshFarms Co,3.05,2,0.95,100,4.8,Tue/Thu
+G006,Fresh Strawberries,Quality Foods Inc,3.02,6,0.82,100,4.3,Daily
+G006,Fresh Strawberries,Wholesale Direct,3.16,2,0.89,50,4.5,Mon/Wed/Fri
+G007,Broccoli Crowns,Quality Foods Inc,2.14,2,0.98,100,4.3,Mon-Fri
+G007,Broccoli Crowns,Premier Supply,1.67,2,0.85,100,4.6,Mon/Wed/Fri
+G007,Broccoli Crowns,FreshFarms Co,1.83,3,0.88,50,4.4,Tue/Thu
+G007,Broccoli Crowns,Wholesale Direct,2.16,6,0.97,100,4.4,Mon-Fri
+G008,Yellow Onions,Wholesale Direct,0.8,1,0.98,50,4.4,Mon/Wed/Fri
+G008,Yellow Onions,Quality Foods Inc,0.74,1,0.94,100,4.3,Mon/Wed/Fri
+G008,Yellow Onions,FreshFarms Co,0.9,5,0.94,50,4.6,Daily
+G008,Yellow Onions,Daily Distributors,0.74,6,0.9,100,4.3,Mon-Fri
+G009,Fresh Spinach,Daily Distributors,2.57,6,0.89,25,4.0,Mon-Fri
+G009,Fresh Spinach,Quality Foods Inc,2.25,1,0.84,25,4.5,Tue/Thu
+G009,Fresh Spinach,Premier Supply,2.19,2,0.9,25,4.2,Mon-Fri
+G010,Potatoes,Daily Distributors,3.54,1,0.86,50,4.1,Daily
+G010,Potatoes,FreshFarms Co,3.52,1,0.97,100,4.7,Mon-Fri
+G010,Potatoes,Wholesale Direct,3.66,1,0.93,25,4.5,Mon/Wed/Fri
+G010,Potatoes,Quality Foods Inc,3.13,6,0.91,50,4.5,Mon/Wed/Fri
+G011,Whole Milk Gallon,Wholesale Direct,2.23,2,0.9,25,4.0,Tue/Thu
+G011,Whole Milk Gallon,FreshFarms Co,2.29,4,0.86,50,4.7,Mon/Wed/Fri
+G012,2% Milk Gallon,Daily Distributors,2.35,5,0.95,100,4.5,Mon-Fri
+G012,2% Milk Gallon,FreshFarms Co,2.26,4,0.88,50,4.8,Mon/Wed/Fri
+G012,2% Milk Gallon,Wholesale Direct,2.79,6,0.83,100,4.1,Tue/Thu
+G012,2% Milk Gallon,Premier Supply,2.63,6,0.84,25,4.5,Tue/Thu
+G013,Large Eggs Dozen,Quality Foods Inc,2.51,1,0.89,50,4.6,Tue/Thu
+G013,Large Eggs Dozen,Wholesale Direct,3.26,4,0.86,25,4.5,Mon/Wed/Fri
+G013,Large Eggs Dozen,Premier Supply,3.36,2,0.97,50,4.4,Tue/Thu
+G014,Cheddar Cheese Block,Wholesale Direct,3.89,4,0.85,50,4.1,Daily
+G014,Cheddar Cheese Block,Quality Foods Inc,4.3,6,0.84,100,5.0,Tue/Thu
+G014,Cheddar Cheese Block,FreshFarms Co,3.64,6,0.86,25,4.4,Mon-Fri
+G014,Cheddar Cheese Block,Premier Supply,3.54,2,0.84,100,4.1,Mon-Fri
+G015,Greek Yogurt,Wholesale Direct,0.96,1,0.82,50,4.8,Daily
+G015,Greek Yogurt,Daily Distributors,0.72,3,0.94,50,4.6,Tue/Thu
+G015,Greek Yogurt,FreshFarms Co,0.88,4,0.92,25,4.2,Mon-Fri
+G016,Butter Sticks,Quality Foods Inc,3.73,6,0.88,100,4.5,Tue/Thu
+G016,Butter Sticks,Wholesale Direct,3.04,4,0.92,100,4.3,Mon/Wed/Fri
+G016,Butter Sticks,FreshFarms Co,3.11,4,0.92,25,4.6,Daily
+G016,Butter Sticks,Premier Supply,3.34,5,0.92,50,4.7,Mon/Wed/Fri
+G017,Sour Cream,Quality Foods Inc,1.48,2,0.89,50,4.5,Mon-Fri
+G017,Sour Cream,Wholesale Direct,1.45,1,0.88,25,4.5,Mon/Wed/Fri
+G017,Sour Cream,FreshFarms Co,1.64,2,0.95,50,4.7,Mon/Wed/Fri
+G017,Sour Cream,Premier Supply,1.6,3,0.98,100,5.0,Mon-Fri
+G018,Cream Cheese,Quality Foods Inc,2.2,2,0.89,100,4.2,Mon/Wed/Fri
+G018,Cream Cheese,Wholesale Direct,1.73,6,0.93,25,4.4,Tue/Thu
+G018,Cream Cheese,Daily Distributors,2.19,2,0.97,25,4.6,Mon-Fri
+G019,Ground Beef 80/20,Daily Distributors,4.27,4,0.97,25,4.2,Tue/Thu
+G019,Ground Beef 80/20,FreshFarms Co,3.76,5,0.83,100,4.9,Mon-Fri
+G020,Chicken Breast,Wholesale Direct,5.03,3,0.95,25,4.4,Mon-Fri
+G020,Chicken Breast,Quality Foods Inc,4.27,4,0.97,25,4.3,Daily
+G021,Pork Chops,Quality Foods Inc,2.94,6,0.83,100,4.3,Tue/Thu
+G021,Pork Chops,Daily Distributors,3.47,6,0.93,50,4.8,Mon/Wed/Fri
+G022,Salmon Fillet,Daily Distributors,7.5,2,0.86,100,5.0,Mon/Wed/Fri
+G022,Salmon Fillet,Premier Supply,8.54,2,0.84,25,5.0,Mon/Wed/Fri
+G022,Salmon Fillet,Wholesale Direct,9.68,1,0.9,25,4.4,Mon-Fri
+G023,Ground Turkey,Quality Foods Inc,3.95,4,0.83,25,4.1,Tue/Thu
+G023,Ground Turkey,Premier Supply,3.29,1,0.92,25,4.5,Tue/Thu
+G023,Ground Turkey,Wholesale Direct,4.07,5,0.91,25,4.8,Tue/Thu
+G023,Ground Turkey,Daily Distributors,3.93,4,0.87,25,4.9,Tue/Thu
+G024,Bacon Pack,Premier Supply,5.3,6,0.99,100,4.2,Daily
+G024,Bacon Pack,Quality Foods Inc,4.92,2,0.83,50,4.8,Mon/Wed/Fri
+G024,Bacon Pack,Wholesale Direct,5.09,3,0.83,100,4.6,Mon/Wed/Fri
+G024,Bacon Pack,FreshFarms Co,4.87,5,0.98,50,4.1,Mon/Wed/Fri
+G025,Tilapia Fillet,Quality Foods Inc,5.56,3,0.93,25,4.0,Mon-Fri
+G025,Tilapia Fillet,FreshFarms Co,5.75,6,0.86,100,4.2,Daily
+G025,Tilapia Fillet,Premier Supply,6.65,2,0.87,100,4.4,Mon-Fri
+G025,Tilapia Fillet,Wholesale Direct,6.25,6,0.9,25,4.3,Tue/Thu
+G026,Deli Ham Sliced,Quality Foods Inc,4.76,3,0.93,100,4.6,Tue/Thu
+G026,Deli Ham Sliced,Daily Distributors,4.1,2,0.96,25,4.9,Daily
+G026,Deli Ham Sliced,FreshFarms Co,4.6,1,0.95,50,4.2,Tue/Thu
+G027,White Bread Loaf,Wholesale Direct,1.56,4,0.88,50,4.8,Daily
+G027,White Bread Loaf,Daily Distributors,1.43,5,0.98,25,4.5,Mon-Fri
+G027,White Bread Loaf,Premier Supply,1.44,5,0.84,50,4.4,Tue/Thu
+G027,White Bread Loaf,Quality Foods Inc,1.79,1,0.88,100,4.1,Mon-Fri
+G028,Whole Wheat Bread,Quality Foods Inc,1.89,2,0.95,25,4.8,Mon/Wed/Fri
+G028,Whole Wheat Bread,FreshFarms Co,1.94,4,0.95,100,4.9,Mon/Wed/Fri
+G029,Hamburger Buns 8ct,Quality Foods Inc,1.22,1,0.95,50,4.1,Tue/Thu
+G029,Hamburger Buns 8ct,Wholesale Direct,1.37,3,0.91,100,4.9,Daily
+G029,Hamburger Buns 8ct,Premier Supply,1.38,6,0.91,25,4.5,Mon-Fri
+G029,Hamburger Buns 8ct,FreshFarms Co,1.35,1,0.96,50,4.2,Tue/Thu
+G030,Bagels 6ct,FreshFarms Co,2.4,2,0.83,25,4.7,Mon-Fri
+G030,Bagels 6ct,Quality Foods Inc,2.57,4,0.97,100,4.8,Tue/Thu
+G030,Bagels 6ct,Wholesale Direct,2.13,2,0.95,100,4.6,Daily
+G031,Dinner Rolls 12ct,Premier Supply,2.06,1,0.89,100,4.3,Mon/Wed/Fri
+G031,Dinner Rolls 12ct,FreshFarms Co,2.1,1,0.93,100,4.9,Mon-Fri
+G032,Croissants 6ct,Quality Foods Inc,3.65,1,0.86,25,5.0,Mon-Fri
+G032,Croissants 6ct,Daily Distributors,3.35,3,0.98,25,5.0,Mon-Fri
+G032,Croissants 6ct,FreshFarms Co,3.26,1,0.89,50,4.3,Mon-Fri
+G033,White Rice 5lb,Daily Distributors,5.08,1,0.86,25,4.5,Daily
+G033,White Rice 5lb,Quality Foods Inc,4.16,2,0.83,25,4.1,Daily
+G034,Pasta Spaghetti,Daily Distributors,1.1,4,0.87,50,4.8,Tue/Thu
+G034,Pasta Spaghetti,Quality Foods Inc,0.84,2,0.98,25,4.9,Daily
+G034,Pasta Spaghetti,FreshFarms Co,0.94,4,0.82,50,4.2,Mon-Fri
+G034,Pasta Spaghetti,Wholesale Direct,0.83,1,0.86,50,4.8,Mon/Wed/Fri
+G035,Canned Tomatoes,Daily Distributors,0.79,1,0.98,25,4.6,Mon-Fri
+G035,Canned Tomatoes,Wholesale Direct,0.82,3,0.85,100,5.0,Daily
+G036,Black Beans Can,Premier Supply,0.67,1,0.94,100,5.0,Mon/Wed/Fri
+G036,Black Beans Can,FreshFarms Co,0.73,6,0.86,100,4.9,Tue/Thu
+G037,Olive Oil 16oz,Premier Supply,6.64,1,0.92,50,4.5,Mon/Wed/Fri
+G037,Olive Oil 16oz,Daily Distributors,4.98,6,0.96,25,4.0,Daily
+G037,Olive Oil 16oz,Wholesale Direct,6.1,3,0.92,100,4.8,Daily
+G037,Olive Oil 16oz,Quality Foods Inc,5.87,6,0.87,50,4.5,Mon-Fri
+G038,All-Purpose Flour 5lb,Daily Distributors,3.73,4,0.83,100,4.5,Mon-Fri
+G038,All-Purpose Flour 5lb,Wholesale Direct,3.4,1,0.98,25,4.1,Daily
+G039,White Sugar 4lb,Quality Foods Inc,2.6,6,0.99,50,4.7,Daily
+G039,White Sugar 4lb,FreshFarms Co,2.82,6,0.91,100,4.7,Mon-Fri
+G040,Peanut Butter 16oz,FreshFarms Co,2.18,4,0.94,25,4.3,Mon/Wed/Fri
+G040,Peanut Butter 16oz,Quality Foods Inc,2.21,1,0.96,25,4.8,Mon/Wed/Fri
+G041,Cereal Box,FreshFarms Co,2.98,2,0.94,25,4.5,Mon-Fri
+G041,Cereal Box,Quality Foods Inc,2.78,5,0.85,25,4.3,Mon-Fri
+G041,Cereal Box,Wholesale Direct,3.2,4,0.88,50,4.5,Mon-Fri
+G042,Spaghetti Sauce,Daily Distributors,2.18,5,0.83,25,4.2,Daily
+G042,Spaghetti Sauce,Wholesale Direct,1.8,1,0.96,50,4.2,Mon-Fri
+G042,Spaghetti Sauce,Quality Foods Inc,1.82,1,0.87,25,4.7,Mon-Fri
+G043,Coca-Cola 12pk,Wholesale Direct,4.31,5,0.89,25,4.8,Mon/Wed/Fri
+G043,Coca-Cola 12pk,Daily Distributors,4.12,5,0.96,25,4.8,Mon-Fri
+G043,Coca-Cola 12pk,Quality Foods Inc,3.62,4,0.93,25,4.2,Tue/Thu
+G044,Orange Juice 64oz,Daily Distributors,3.35,3,0.97,50,4.1,Mon-Fri
+G044,Orange Juice 64oz,Premier Supply,3.15,1,0.82,100,4.9,Tue/Thu
+G045,Bottled Water 24pk,Daily Distributors,2.97,5,0.87,25,4.5,Mon/Wed/Fri
+G045,Bottled Water 24pk,Premier Supply,2.76,2,0.92,25,4.4,Mon-Fri
+G045,Bottled Water 24pk,Quality Foods Inc,2.48,3,0.92,25,4.0,Mon-Fri
+G045,Bottled Water 24pk,FreshFarms Co,2.23,4,0.95,25,4.2,Mon/Wed/Fri
+G046,Ground Coffee 12oz,Quality Foods Inc,6.59,5,0.98,25,4.3,Daily
+G046,Ground Coffee 12oz,Wholesale Direct,5.07,1,0.97,100,4.7,Mon/Wed/Fri
+G047,Tea Bags 100ct,Quality Foods Inc,4.5,3,0.95,100,4.8,Daily
+G047,Tea Bags 100ct,Premier Supply,4.14,2,0.93,25,4.1,Mon-Fri
+G047,Tea Bags 100ct,FreshFarms Co,4.48,3,0.83,25,4.5,Mon-Fri
+G048,Apple Juice 64oz,Premier Supply,2.43,4,0.82,100,4.0,Mon/Wed/Fri
+G048,Apple Juice 64oz,Daily Distributors,2.05,4,0.96,50,4.6,Daily
+G049,Energy Drink 4pk,Daily Distributors,4.49,4,0.96,25,4.4,Daily
+G049,Energy Drink 4pk,Premier Supply,4.73,3,0.98,50,4.3,Daily
+G049,Energy Drink 4pk,Wholesale Direct,5.43,4,0.9,100,5.0,Mon-Fri
+G050,Sports Drink 8pk,FreshFarms Co,3.62,3,0.92,50,4.5,Mon/Wed/Fri
+G050,Sports Drink 8pk,Daily Distributors,4.08,4,0.83,100,4.3,Daily
+G050,Sports Drink 8pk,Premier Supply,4.39,4,0.94,25,4.8,Daily
+G050,Sports Drink 8pk,Quality Foods Inc,4.3,1,0.99,50,4.4,Mon-Fri
